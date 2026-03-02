@@ -80,6 +80,7 @@ public class QuestionService {
                 score++;
             }
         }
+        System.out.println(responses.size());
         return new ResponseEntity<>(score,HttpStatus.OK);
     }
 }
